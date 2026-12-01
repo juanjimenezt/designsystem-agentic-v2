@@ -4,6 +4,7 @@ Design system **DS Agéntico (test v3)** exportado desde Figma para que un agent
 
 - **Fuente única:** el archivo de Figma [DS Agéntico test v3](https://www.figma.com/design/u2WqrRjBdNMN9jYRlr7Cee/DS-Agentico-test---v3). Este repo se genera en una sola dirección desde Figma: no se edita a mano.
 - **Base de código:** React + [HeroUI v2](https://www.heroui.com) + Tailwind CSS v4.
+- **Sitio de documentación:** https://juanjimenezt.github.io/designsystem-agentic-v2/ (se publica solo con cada push a `main`).
 - **Estado:** en construcción por fases (ver CHANGELOG.md).
 
 ## Para agentes de IA
@@ -20,6 +21,7 @@ Lee [AGENTS.md](AGENTS.md). Las reglas que el agente respeta siempre están en [
 | `src/components/` | Un componente React por ficha, limitado a los valores del catálogo. |
 | `src/theme/` | Tema de HeroUI construido desde los tokens. |
 | `src/demo/` | Página de ejemplo hecha solo con componentes del DS. |
+| `src/site/` | Sitio de documentación para GitHub Pages: lee `docs/`, `tokens/` y `catalog/` y muestra ejemplos vivos. |
 
 ## Demo
 
@@ -33,7 +35,7 @@ Página de ejemplo en `src/demo/`, hecha solo con componentes y tokens del DS (d
 
 ```bash
 npm install
-npm run dev        # demo en http://localhost:5173
+npm run dev        # sitio de documentación en http://localhost:5173 (la demo está en #/demo)
 npm run build      # tokens + typecheck + build
 npm run check:tokens  # verifica que no haya colores literales en src/
 ```

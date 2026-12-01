@@ -1,0 +1,21 @@
+/* Estilos de lectura del sitio de documentación. Solo tokens del DS. */
+.ds-prose { color: var(--ds-text-primary); font: var(--ds-type-body); overflow-wrap: anywhere; }
+.ds-prose > * + * { margin-top: var(--ds-space-4); }
+.ds-prose h1 { font: var(--ds-type-h1); letter-spacing: -0.01em; }
+.ds-prose h2 { font: var(--ds-type-h2); margin-top: var(--ds-space-10); padding-top: var(--ds-space-4); border-top: var(--ds-border-1) solid var(--ds-border-default); }
+.ds-prose h3 { font: var(--ds-type-h3); margin-top: var(--ds-space-8); }
+.ds-prose blockquote { border-inline-start: var(--ds-border-2) solid var(--ds-action-primary); background: var(--ds-feedback-info-surface); padding: var(--ds-space-3) var(--ds-space-4); border-radius: var(--ds-radius-md); color: var(--ds-text-secondary); }
+.ds-prose ul, .ds-prose ol { padding-inline-start: var(--ds-space-6); }
+.ds-prose ul { list-style: disc; }
+.ds-prose ol { list-style: decimal; }
+.ds-prose li + li { margin-top: var(--ds-space-1); }
+.ds-prose a { color: var(--ds-action-primary); text-decoration: underline; text-underline-offset: 2px; }
+.ds-prose a:focus-visible { outline: var(--ds-border-2) solid var(--ds-focus-ring); outline-offset: 2px; }
+.ds-prose code { font-family: Menlo, ui-monospace, monospace; font-size: 0.9em; background: var(--ds-surface-muted); padding: 0 var(--ds-space-1); border-radius: var(--ds-radius-sm); }
+.ds-prose pre, .ds-code { background: var(--ds-surface-muted); padding: var(--ds-space-4); border-radius: var(--ds-radius-lg); overflow-x: auto; font: var(--ds-type-body-sm); font-family: Menlo, ui-monospace, monospace; }
+.ds-prose pre code { background: none; padding: 0; }
+.ds-prose table { width: 100%; border-collapse: collapse; font: var(--ds-type-body-sm); display: block; overflow-x: auto; }
+.ds-prose th { text-align: start; color: var(--ds-text-secondary); font-weight: 600; }
+.ds-prose th, .ds-prose td { padding: var(--ds-space-2) var(--ds-space-3); border-bottom: var(--ds-border-1) solid var(--ds-border-default); vertical-align: top; }
+.ds-prose img { max-width: 100%; border-radius: var(--ds-radius-md); border: var(--ds-border-1) solid var(--ds-border-default); }
+.ds-prose hr { border: 0; border-top: var(--ds-border-1) solid var(--ds-border-default); }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 · 2026-12-01 · Sitio en GitHub Pages
+
+- Sitio de documentación (`src/site/`): muestra todos los Markdown del repo, vistas visuales de color, espaciado, radios, tipografía, elevación y movimiento desde los tokens, un ejemplo vivo de cada componente, la demo y enlaces a cada página del archivo de Figma.
+- Workflow `.github/workflows/pages.yml`: verifica tokens, compila y publica en GitHub Pages con cada push a `main`.
+
 ## 0.1.2 · 2026-12-01 · Fase 3
 
 - Tema dark: la escala de cada color se invierte (50 ↔ 900) para que encabezados de tabla, alertas y barras de progreso tengan contraste en modo oscuro.
