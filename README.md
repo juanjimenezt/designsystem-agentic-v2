@@ -6,6 +6,10 @@ Design system **DS Agéntico (test v3)** exportado desde Figma para que un agent
 - **Base de código:** React + [HeroUI v2](https://www.heroui.com) + Tailwind CSS v4.
 - **Estado:** en construcción por fases (ver CHANGELOG.md).
 
+## Para agentes de IA
+
+Lee [AGENTS.md](AGENTS.md). Las reglas que el agente respeta siempre están en [docs/governance.md](docs/governance.md) (Gobernanza v0.4 del chapter) y las brechas ya conocidas del DS en [docs/brechas.md](docs/brechas.md).
+
 ## Estructura
 
 | Carpeta | Qué contiene |
