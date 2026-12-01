@@ -21,6 +21,14 @@ Lee [AGENTS.md](AGENTS.md). Las reglas que el agente respeta siempre están en [
 | `src/theme/` | Tema de HeroUI construido desde los tokens. |
 | `src/demo/` | Página de ejemplo hecha solo con componentes del DS. |
 
+## Demo
+
+Página de ejemplo en `src/demo/`, hecha solo con componentes y tokens del DS (datos de ejemplo).
+
+| Light | Dark |
+| --- | --- |
+| ![Demo en modo claro](docs/assets/demo-light.png) | ![Demo en modo oscuro](docs/assets/demo-dark.png) |
+
 ## Uso
 
 ```bash

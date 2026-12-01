@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 · 2026-12-01 · Fase 3
+
+- Tema dark: la escala de cada color se invierte (50 ↔ 900) para que encabezados de tabla, alertas y barras de progreso tengan contraste en modo oscuro.
+- Capturas de la demo en light y dark en `docs/assets/`.
+- Verificado: `npm run build` y `npm run check:tokens` sin errores.
+
 ## 0.1.1 · 2026-12-01 · Fase 2
 
 - Gobernanza v0.4 del chapter en `docs/governance.md`.

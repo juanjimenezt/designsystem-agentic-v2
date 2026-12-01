@@ -9,8 +9,13 @@ const resolve = (v: any): any => {
   const m = typeof v === "string" && v.match(/^\{(.+)\}$/);
   return m ? resolve(get(m[1]).$value) : v;
 };
-const scale = (family: string) =>
-  Object.fromEntries(Object.entries(get(`core.color.${family}`)).map(([k, t]: [string, any]) => [k, t.$value]));
+// En dark la escala se invierte (50 ↔ 900), como hace HeroUI con sus paletas oscuras.
+const scale = (family: string, mode: "light" | "dark" = "light") => {
+  const entries = Object.entries(get(`core.color.${family}`)).filter(([k]) => !k.startsWith("$")) as [string, any][];
+  const values = entries.map(([, t]) => t.$value);
+  if (mode === "dark") values.reverse();
+  return Object.fromEntries(entries.map(([k], i) => [k, values[i]]));
+};
 const sem = (mode: "light" | "dark", path: string) => resolve(get(`semantic.${mode}.${path}`).$value);
 const px = (path: string) => resolve(get(path).$value);
 
@@ -21,11 +26,11 @@ const colors = (mode: "light" | "dark") => ({
   focus: sem(mode, "focus.ring"),
   content1: sem(mode, "surface.default"),
   content2: sem(mode, "surface.muted"),
-  default: { ...scale("neutral"), DEFAULT: scale("neutral")["200"], foreground: sem(mode, "text.primary") },
-  primary: { ...scale("brand"), DEFAULT: sem(mode, "action.primary"), foreground: sem(mode, "text.on-action") },
-  danger: { ...scale("danger"), DEFAULT: sem(mode, "action.danger"), foreground: sem(mode, "text.on-action") },
-  success: { ...scale("success"), DEFAULT: sem(mode, "action.success"), foreground: sem(mode, "text.on-action") },
-  warning: { ...scale("warning"), DEFAULT: sem(mode, "action.warning"), foreground: sem(mode, "text.on-action") },
+  default: { ...scale("neutral", mode), DEFAULT: scale("neutral", mode)["200"], foreground: sem(mode, "text.primary") },
+  primary: { ...scale("brand", mode), DEFAULT: sem(mode, "action.primary"), foreground: sem(mode, "text.on-action") },
+  danger: { ...scale("danger", mode), DEFAULT: sem(mode, "action.danger"), foreground: sem(mode, "text.on-action") },
+  success: { ...scale("success", mode), DEFAULT: sem(mode, "action.success"), foreground: sem(mode, "text.on-action") },
+  warning: { ...scale("warning", mode), DEFAULT: sem(mode, "action.warning"), foreground: sem(mode, "text.on-action") },
   // "secondary" existe en los componentes de Figma pero no tiene escala en Core:
   // se hereda el valor que trae HeroUI y queda registrado en docs/brechas.md (B-01).
 });
