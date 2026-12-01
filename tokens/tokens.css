@@ -1,0 +1,153 @@
+/* Generado por scripts/build-tokens.mjs desde tokens/tokens.json. No editar a mano. */
+
+/* Core: primitivos. Los componentes no los usan directo (Regla 4). */
+:root {
+  --ds-color-brand-50: #e6f1fe;
+  --ds-color-brand-100: #cce3fd;
+  --ds-color-brand-200: #99c7fb;
+  --ds-color-brand-300: #66aaf9;
+  --ds-color-brand-400: #338ef7;
+  --ds-color-brand-500: #006fee;
+  --ds-color-brand-600: #005bc4;
+  --ds-color-brand-700: #004493;
+  --ds-color-brand-800: #002e62;
+  --ds-color-brand-900: #001731;
+  --ds-color-neutral-50: #fafafa;
+  --ds-color-neutral-100: #f4f4f5;
+  --ds-color-neutral-200: #e4e4e7;
+  --ds-color-neutral-300: #d4d4d8;
+  --ds-color-neutral-400: #a1a1aa;
+  --ds-color-neutral-500: #71717a;
+  --ds-color-neutral-600: #52525b;
+  --ds-color-neutral-700: #3f3f46;
+  --ds-color-neutral-800: #27272a;
+  --ds-color-neutral-900: #18181b;
+  --ds-color-danger-50: #fee7ef;
+  --ds-color-danger-100: #fdd0df;
+  --ds-color-danger-200: #faa0bf;
+  --ds-color-danger-300: #f871a0;
+  --ds-color-danger-400: #f54180;
+  --ds-color-danger-500: #f31260;
+  --ds-color-danger-600: #c20e4d;
+  --ds-color-danger-700: #920b3a;
+  --ds-color-danger-800: #610726;
+  --ds-color-danger-900: #310413;
+  --ds-color-success-50: #f3fbf9;
+  --ds-color-success-100: #e7f8f2;
+  --ds-color-success-200: #c3eddf;
+  --ds-color-success-300: #93dfc6;
+  --ds-color-success-400: #4ccaa0;
+  --ds-color-success-500: #10b981;
+  --ds-color-success-600: #0e9d6e;
+  --ds-color-success-700: #0b815a;
+  --ds-color-success-800: #096647;
+  --ds-color-success-900: #064a34;
+  --ds-color-warning-50: #fefaf3;
+  --ds-color-warning-100: #fef5e7;
+  --ds-color-warning-200: #fce7c2;
+  --ds-color-warning-300: #fad391;
+  --ds-color-warning-400: #f7b648;
+  --ds-color-warning-500: #f59e0b;
+  --ds-color-warning-600: #d08609;
+  --ds-color-warning-700: #ab6f08;
+  --ds-color-warning-800: #875706;
+  --ds-color-warning-900: #623f04;
+  --ds-color-white: #ffffff;
+  --ds-color-black: #000000;
+  --ds-space-0: 0px;
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-5: 20px;
+  --ds-space-6: 24px;
+  --ds-space-8: 32px;
+  --ds-space-10: 40px;
+  --ds-space-12: 48px;
+  --ds-space-16: 64px;
+  --ds-radius-none: 0px;
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-xl: 16px;
+  --ds-radius-full: 9999px;
+  --ds-border-1: 1px;
+  --ds-border-2: 2px;
+  --ds-font-size-xs: 12px;
+  --ds-font-size-sm: 14px;
+  --ds-font-size-md: 16px;
+  --ds-font-size-lg: 18px;
+  --ds-font-size-xl: 20px;
+  --ds-font-size-2xl: 24px;
+  --ds-font-size-3xl: 30px;
+  --ds-font-size-4xl: 36px;
+  --ds-motion-duration-fast: 100ms;
+  --ds-motion-duration-base: 200ms;
+  --ds-motion-duration-slow: 300ms;
+  --ds-opacity-disabled: 0.5;
+  --ds-type-display: 600 36px/44px "Inter", system-ui, sans-serif;
+  --ds-type-h1: 600 30px/36px "Inter", system-ui, sans-serif;
+  --ds-type-h2: 600 24px/32px "Inter", system-ui, sans-serif;
+  --ds-type-h3: 600 20px/28px "Inter", system-ui, sans-serif;
+  --ds-type-body-lg: 400 18px/28px "Inter", system-ui, sans-serif;
+  --ds-type-body: 400 16px/24px "Inter", system-ui, sans-serif;
+  --ds-type-body-sm: 400 14px/20px "Inter", system-ui, sans-serif;
+  --ds-type-label: 500 14px/20px "Inter", system-ui, sans-serif;
+  --ds-type-caption: 500 12px/16px "Inter", system-ui, sans-serif;
+  --ds-elevation-sm: 0 1px 2px 0 rgba(0,0,0,0.06);
+  --ds-elevation-md: 0 4px 8px 0 rgba(0,0,0,0.10);
+  --ds-elevation-lg: 0 10px 20px 0 rgba(0,0,0,0.14);
+}
+
+/* Semantic · modo light */
+:root,
+.light {
+  --ds-surface-background: #e6f1fe;
+  --ds-surface-default: #ffffff;
+  --ds-surface-muted: #cce3fd;
+  --ds-text-primary: #001731;
+  --ds-text-secondary: #004493;
+  --ds-text-muted: #005bc4;
+  --ds-text-on-action: #ffffff;
+  --ds-border-default: #99c7fb;
+  --ds-border-strong: #338ef7;
+  --ds-action-primary: #006fee;
+  --ds-action-primary-hover: #005bc4;
+  --ds-action-danger: #f31260;
+  --ds-action-success: #10b981;
+  --ds-action-warning: #f59e0b;
+  --ds-feedback-danger-text: #c20e4d;
+  --ds-feedback-danger-surface: #fee7ef;
+  --ds-feedback-success-text: #0b815a;
+  --ds-feedback-success-surface: #f3fbf9;
+  --ds-feedback-warning-text: #ab6f08;
+  --ds-feedback-warning-surface: #fefaf3;
+  --ds-feedback-info-surface: #e6f1fe;
+  --ds-focus-ring: #006fee;
+}
+
+/* Semantic · modo dark */
+.dark {
+  --ds-surface-background: #18181b;
+  --ds-surface-default: #27272a;
+  --ds-surface-muted: #27272a;
+  --ds-text-primary: #fafafa;
+  --ds-text-secondary: #a1a1aa;
+  --ds-text-muted: #71717a;
+  --ds-text-on-action: #ffffff;
+  --ds-border-default: #3f3f46;
+  --ds-border-strong: #71717a;
+  --ds-action-primary: #338ef7;
+  --ds-action-primary-hover: #66aaf9;
+  --ds-action-danger: #f54180;
+  --ds-action-success: #4ccaa0;
+  --ds-action-warning: #f7b648;
+  --ds-feedback-danger-text: #f871a0;
+  --ds-feedback-danger-surface: #310413;
+  --ds-feedback-success-text: #93dfc6;
+  --ds-feedback-success-surface: #064a34;
+  --ds-feedback-warning-text: #fad391;
+  --ds-feedback-warning-surface: #623f04;
+  --ds-feedback-info-surface: #001731;
+  --ds-focus-ring: #338ef7;
+}

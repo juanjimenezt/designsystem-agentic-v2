@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "../tokens/tokens.css";
+
+@plugin "./theme/hero.ts";
+@source "../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+@custom-variant dark (&:is(.dark *));
+
+/* Tokens semánticos expuestos como utilidades de Tailwind con prefijo ds-.
+   Ej.: bg-ds-surface-default, text-ds-text-secondary, border-ds-border-default, p-ds-6, rounded-ds-lg. */
+@theme inline {
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-ds-surface-background: var(--ds-surface-background);
+  --color-ds-surface-default: var(--ds-surface-default);
+  --color-ds-surface-muted: var(--ds-surface-muted);
+  --color-ds-text-primary: var(--ds-text-primary);
+  --color-ds-text-secondary: var(--ds-text-secondary);
+  --color-ds-text-muted: var(--ds-text-muted);
+  --color-ds-text-on-action: var(--ds-text-on-action);
+  --color-ds-border-default: var(--ds-border-default);
+  --color-ds-border-strong: var(--ds-border-strong);
+  --color-ds-action-primary: var(--ds-action-primary);
+  --color-ds-feedback-info-surface: var(--ds-feedback-info-surface);
+  --color-ds-focus-ring: var(--ds-focus-ring);
+
+  --spacing-ds-0: var(--ds-space-0);
+  --spacing-ds-1: var(--ds-space-1);
+  --spacing-ds-2: var(--ds-space-2);
+  --spacing-ds-3: var(--ds-space-3);
+  --spacing-ds-4: var(--ds-space-4);
+  --spacing-ds-5: var(--ds-space-5);
+  --spacing-ds-6: var(--ds-space-6);
+  --spacing-ds-8: var(--ds-space-8);
+  --spacing-ds-10: var(--ds-space-10);
+  --spacing-ds-12: var(--ds-space-12);
+  --spacing-ds-16: var(--ds-space-16);
+
+  --radius-ds-sm: var(--ds-radius-sm);
+  --radius-ds-md: var(--ds-radius-md);
+  --radius-ds-lg: var(--ds-radius-lg);
+  --radius-ds-xl: var(--ds-radius-xl);
+  --radius-ds-full: var(--ds-radius-full);
+
+  --shadow-ds-sm: var(--ds-elevation-sm);
+  --shadow-ds-md: var(--ds-elevation-md);
+  --shadow-ds-lg: var(--ds-elevation-lg);
+}
+
+/* Estilos de texto type/* de Figma. */
+@utility type-display { font: var(--ds-type-display); letter-spacing: -0.01em; }
+@utility type-h1 { font: var(--ds-type-h1); letter-spacing: -0.01em; }
+@utility type-h2 { font: var(--ds-type-h2); letter-spacing: -0.01em; }
+@utility type-h3 { font: var(--ds-type-h3); }
+@utility type-body-lg { font: var(--ds-type-body-lg); }
+@utility type-body { font: var(--ds-type-body); }
+@utility type-body-sm { font: var(--ds-type-body-sm); }
+@utility type-label { font: var(--ds-type-label); }
+@utility type-caption { font: var(--ds-type-caption); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

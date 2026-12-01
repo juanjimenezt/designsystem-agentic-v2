@@ -1,0 +1,27 @@
+# DS Agéntico · capa de lectura para IA
+
+Design system **DS Agéntico (test v3)** exportado desde Figma para que un agente de IA pueda prototipar con él sin inventar decisiones de diseño.
+
+- **Fuente única:** el archivo de Figma [DS Agéntico test v3](https://www.figma.com/design/u2WqrRjBdNMN9jYRlr7Cee/DS-Agentico-test---v3). Este repo se genera en una sola dirección desde Figma: no se edita a mano.
+- **Base de código:** React + [HeroUI v2](https://www.heroui.com) + Tailwind CSS v4.
+- **Estado:** en construcción por fases (ver CHANGELOG.md).
+
+## Estructura
+
+| Carpeta | Qué contiene |
+| --- | --- |
+| `docs/` | Lineamientos en Markdown: foundations y fichas de componentes. Empieza por [docs/README.md](docs/README.md). |
+| `tokens/` | `tokens.json` (formato W3C, Core + Semantic light/dark) y `tokens.css` generado. |
+| `catalog/` | `components.json`: catálogo de componentes con sus propiedades de Figma. |
+| `src/components/` | Un componente React por ficha, limitado a los valores del catálogo. |
+| `src/theme/` | Tema de HeroUI construido desde los tokens. |
+| `src/demo/` | Página de ejemplo hecha solo con componentes del DS. |
+
+## Uso
+
+```bash
+npm install
+npm run dev        # demo en http://localhost:5173
+npm run build      # tokens + typecheck + build
+npm run check:tokens  # verifica que no haya colores literales en src/
+```

@@ -1,0 +1,2638 @@
+{
+  "$description": "Catálogo de componentes exportado desde Figma el 2026-12-01. Todo componente usado en un prototipo debe estar aquí (Regla 5).",
+  "components": [
+    {
+      "name": "Botón",
+      "slug": "button",
+      "level": "Átomos",
+      "figmaPage": "Button",
+      "doc": "docs/components/button.md",
+      "code": "src/components/Button.tsx",
+      "heroui": "Button",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Focus",
+        "Pressed",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "action/danger",
+        "radius/md"
+      ],
+      "figmaComponentSets": {
+        "Button": {
+          "children": {
+            "type": "TEXT"
+          },
+          "startContent": {
+            "type": "BOOLEAN"
+          },
+          "isLoading": {
+            "type": "BOOLEAN"
+          },
+          "endContent": {
+            "type": "BOOLEAN"
+          },
+          "startContentIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "endContentIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "isIconOnlyIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "bordered",
+              "light",
+              "flat",
+              "faded",
+              "shadow",
+              "ghost"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isIconOnly": {
+            "type": "VARIANT",
+            "options": [
+              "true",
+              "false"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Enlace",
+      "slug": "link",
+      "level": "Átomos",
+      "figmaPage": "Link",
+      "doc": "docs/components/link.md",
+      "code": "src/components/Link.tsx",
+      "heroui": "Link",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Focus",
+        "Visited"
+      ],
+      "tokens": [
+        "action/primary",
+        "focus/ring"
+      ],
+      "figmaComponentSets": {
+        "Link": {
+          "showAnchorIcon": {
+            "type": "BOOLEAN"
+          },
+          "children": {
+            "type": "TEXT"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "foreground",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "md",
+              "sm",
+              "lg"
+            ]
+          },
+          "isBlock": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          },
+          "isUnderline": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Campo",
+      "slug": "input",
+      "level": "Átomos",
+      "figmaPage": "Input",
+      "doc": "docs/components/input.md",
+      "code": "src/components/Input.tsx",
+      "heroui": "Input",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Focus",
+        "Error",
+        "Disabled"
+      ],
+      "tokens": [
+        "border/default",
+        "focus/ring",
+        "action/danger",
+        "surface/default"
+      ],
+      "figmaComponentSets": {
+        "Input": {
+          "isRequired": {
+            "type": "BOOLEAN"
+          },
+          "descriptionText": {
+            "type": "TEXT"
+          },
+          "withDescription": {
+            "type": "BOOLEAN"
+          },
+          "startContent": {
+            "type": "BOOLEAN"
+          },
+          "endContent": {
+            "type": "BOOLEAN"
+          },
+          "contentText": {
+            "type": "TEXT"
+          },
+          "labelText": {
+            "type": "TEXT"
+          },
+          "placeholderText": {
+            "type": "TEXT"
+          },
+          "hasContent": {
+            "type": "BOOLEAN"
+          },
+          "hasPlaceholder": {
+            "type": "BOOLEAN"
+          },
+          "labelPlacement": {
+            "type": "VARIANT",
+            "options": [
+              "inside",
+              "outside",
+              "outside-left"
+            ]
+          },
+          "hovered": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "flat",
+              "faded",
+              "bordered",
+              "underlined"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "md",
+              "full"
+            ]
+          },
+          "selected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Campo numérico",
+      "slug": "number-input",
+      "level": "Átomos",
+      "figmaPage": "Number Input",
+      "doc": "docs/components/number-input.md",
+      "code": "src/components/NumberInput.tsx",
+      "heroui": "NumberInput",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Focus",
+        "Error",
+        "Disabled"
+      ],
+      "tokens": [
+        "border/default",
+        "focus/ring",
+        "action/danger"
+      ],
+      "figmaComponentSets": {
+        "NumberInput": {
+          "label": {
+            "type": "BOOLEAN"
+          },
+          "helperText": {
+            "type": "BOOLEAN"
+          },
+          "placeholder": {
+            "type": "BOOLEAN"
+          },
+          "content": {
+            "type": "BOOLEAN"
+          },
+          "startContent": {
+            "type": "BOOLEAN"
+          },
+          "endContent": {
+            "type": "BOOLEAN"
+          },
+          "isError": {
+            "type": "BOOLEAN"
+          },
+          "description": {
+            "type": "BOOLEAN"
+          },
+          "isRequired": {
+            "type": "BOOLEAN"
+          },
+          "steps": {
+            "type": "VARIANT",
+            "options": [
+              "vertical",
+              "horizontal"
+            ]
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "flat",
+              "faded",
+              "bordered",
+              "underlined"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "hovered": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          }
+        },
+        "Steps": {
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "arrows",
+              "signs"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        },
+        "Arrow": {
+          "function": {
+            "type": "VARIANT",
+            "options": [
+              "Up",
+              "Down"
+            ]
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "arrows",
+              "signs"
+            ]
+          },
+          "hover": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "disabled": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "mode": {
+            "type": "VARIANT",
+            "options": [
+              "vertical",
+              "horizontal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Selector",
+      "slug": "select",
+      "level": "Átomos",
+      "figmaPage": "Select",
+      "doc": "docs/components/select.md",
+      "code": "src/components/Select.tsx",
+      "heroui": "Select",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Open",
+        "Focus",
+        "Error",
+        "Disabled"
+      ],
+      "tokens": [
+        "border/default",
+        "surface/default",
+        "action/primary"
+      ],
+      "figmaComponentSets": {
+        "Select": {
+          "isOpen": {
+            "type": "BOOLEAN"
+          },
+          "isRequired": {
+            "type": "BOOLEAN"
+          },
+          "hasLabel": {
+            "type": "BOOLEAN"
+          },
+          "hasContent": {
+            "type": "BOOLEAN"
+          },
+          "hasPlaceholder": {
+            "type": "BOOLEAN"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "flat",
+              "faded",
+              "bordered",
+              "underlined"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "md",
+              "lg"
+            ]
+          },
+          "labelPlacement": {
+            "type": "VARIANT",
+            "options": [
+              "inside",
+              "outside",
+              "outside-left"
+            ]
+          },
+          "hovered": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "selected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        },
+        "Options": {
+          "hover": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          },
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        },
+        "arrow": {
+          "SelectorIcon": {
+            "type": "VARIANT",
+            "options": [
+              "down",
+              "up"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Casilla de verificación",
+      "slug": "checkbox",
+      "level": "Átomos",
+      "figmaPage": "Checkbox",
+      "doc": "docs/components/checkbox.md",
+      "code": "src/components/Checkbox.tsx",
+      "heroui": "Checkbox",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Focus",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "border/strong",
+        "text/on-action"
+      ],
+      "figmaComponentSets": {
+        "Checkbox": {
+          "state": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "hover",
+              "selected"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "lineThrough": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Radio",
+      "slug": "radio",
+      "level": "Átomos",
+      "figmaPage": "Radio",
+      "doc": "docs/components/radio.md",
+      "code": "src/components/Radio.tsx",
+      "heroui": "Radio",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Focus",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "border/strong"
+      ],
+      "figmaComponentSets": {
+        "Radio": {
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "isHovered": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          },
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          },
+          "isFocused": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          },
+          "isInvalid": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          }
+        },
+        "RadioGroup": {
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "md"
+            ]
+          }
+        },
+        "RadioControl": {
+          "label": {
+            "type": "TEXT"
+          },
+          "showLabel": {
+            "type": "BOOLEAN"
+          },
+          "description": {
+            "type": "TEXT"
+          },
+          "showDescription": {
+            "type": "BOOLEAN"
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "md",
+              "sm",
+              "lg"
+            ]
+          },
+          "isInvalid": {
+            "type": "VARIANT",
+            "options": [
+              "False",
+              "True"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "True",
+              "False"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Interruptor",
+      "slug": "switch",
+      "level": "Átomos",
+      "figmaPage": "Switch",
+      "doc": "docs/components/switch.md",
+      "code": "src/components/Switch.tsx",
+      "heroui": "Switch",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Focus",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "border/strong"
+      ],
+      "figmaComponentSets": {
+        "Switch": {
+          "Label": {
+            "type": "TEXT"
+          },
+          "thumbIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "true",
+              "false"
+            ]
+          },
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          },
+          "icon": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          },
+          "showLabel": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Avatar",
+      "slug": "avatar",
+      "level": "Átomos",
+      "figmaPage": "Avatar",
+      "doc": "docs/components/avatar.md",
+      "code": "src/components/Avatar.tsx",
+      "heroui": "Avatar",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Imagen",
+        "Iniciales"
+      ],
+      "tokens": [
+        "surface/muted",
+        "text/primary"
+      ],
+      "figmaComponentSets": {
+        "Avatar": {
+          "Avatar Icon": {
+            "type": "BOOLEAN"
+          },
+          "Avatar Text": {
+            "type": "BOOLEAN"
+          },
+          "Text": {
+            "type": "TEXT"
+          },
+          "Avatar Image": {
+            "type": "BOOLEAN"
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "danger",
+              "warning"
+            ]
+          }
+        },
+        "Image": {
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isBordered": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Insignia",
+      "slug": "badge",
+      "level": "Átomos",
+      "figmaPage": "Badge",
+      "doc": "docs/components/badge.md",
+      "code": "src/components/Badge.tsx",
+      "heroui": "Badge",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Oculto"
+      ],
+      "tokens": [
+        "action/danger",
+        "text/on-action"
+      ],
+      "figmaComponentSets": {
+        "Badge": {
+          "content": {
+            "type": "TEXT"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "flat",
+              "faded",
+              "shadow"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "showOutline": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Chip",
+      "slug": "chip",
+      "level": "Átomos",
+      "figmaPage": "Chip",
+      "doc": "docs/components/chip.md",
+      "code": "src/components/Chip.tsx",
+      "heroui": "Chip",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Disabled"
+      ],
+      "tokens": [
+        "surface/muted",
+        "text/primary",
+        "action/primary"
+      ],
+      "figmaComponentSets": {
+        "Chip": {
+          "Children": {
+            "type": "TEXT"
+          },
+          "StartContent": {
+            "type": "BOOLEAN"
+          },
+          "EndContent": {
+            "type": "BOOLEAN"
+          },
+          "StartContentIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "EndContentIcon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "Avatar": {
+            "type": "BOOLEAN"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "bordered",
+              "light",
+              "flat",
+              "faded",
+              "shadow",
+              "dot"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Cargador",
+      "slug": "spinner",
+      "level": "Átomos",
+      "figmaPage": "Spinner",
+      "doc": "docs/components/spinner.md",
+      "code": "src/components/Spinner.tsx",
+      "heroui": "Spinner",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Cargando"
+      ],
+      "tokens": [
+        "action/primary"
+      ],
+      "figmaComponentSets": {
+        "Spinner": {
+          "label": {
+            "type": "TEXT"
+          },
+          "ShowLabel": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "theme": {
+            "type": "VARIANT",
+            "options": [
+              "dark",
+              "default"
+            ]
+          },
+          "laberColor": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Divisor",
+      "slug": "divider",
+      "level": "Átomos",
+      "figmaPage": "Divider",
+      "doc": "docs/components/divider.md",
+      "code": "src/components/Divider.tsx",
+      "heroui": "Divider",
+      "status": "disponible",
+      "states": [
+        "Default"
+      ],
+      "tokens": [
+        "border/default"
+      ],
+      "figmaComponentSets": {
+        "Divider": {
+          "orientation": {
+            "type": "VARIANT",
+            "options": [
+              "horizontal",
+              "vertical"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Tecla",
+      "slug": "kbd",
+      "level": "Átomos",
+      "figmaPage": "Kbd",
+      "doc": "docs/components/kbd.md",
+      "code": "src/components/Kbd.tsx",
+      "heroui": "Kbd",
+      "status": "disponible",
+      "states": [
+        "Default"
+      ],
+      "tokens": [
+        "surface/muted",
+        "border/default",
+        "text/primary"
+      ],
+      "figmaComponentSets": {
+        "Kbd": {
+          "children": {
+            "type": "TEXT"
+          },
+          "keys": {
+            "type": "VARIANT",
+            "options": [
+              "capslock",
+              "command",
+              "ctrl",
+              "delete",
+              "down",
+              "end",
+              "enter",
+              "escape",
+              "help",
+              "home",
+              "left",
+              "option",
+              "pagedown",
+              "pageup",
+              "right",
+              "shift",
+              "space",
+              "tab",
+              "up"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Alerta",
+      "slug": "alert",
+      "level": "Moléculas",
+      "figmaPage": "Alert",
+      "doc": "docs/components/alert.md",
+      "code": "src/components/Alert.tsx",
+      "heroui": "Alert",
+      "status": "disponible",
+      "states": [
+        "Visible",
+        "Descartable"
+      ],
+      "tokens": [
+        "feedback/*-surface",
+        "feedback/*-text"
+      ],
+      "figmaComponentSets": {
+        "Alert": {
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        },
+        "alert-composition": {
+          "description": {
+            "type": "TEXT"
+          },
+          "showClose": {
+            "type": "BOOLEAN"
+          },
+          "showIcon": {
+            "type": "BOOLEAN"
+          },
+          "icon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "title": {
+            "type": "TEXT"
+          },
+          "showTitle": {
+            "type": "BOOLEAN"
+          },
+          "showDescription": {
+            "type": "BOOLEAN"
+          },
+          "showActions": {
+            "type": "BOOLEAN"
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Notificación",
+      "slug": "toast",
+      "level": "Moléculas",
+      "figmaPage": "Toast",
+      "doc": "docs/components/toast.md",
+      "code": "src/components/Toast.tsx",
+      "heroui": "Toast",
+      "status": "disponible",
+      "states": [
+        "Visible",
+        "Descartado"
+      ],
+      "tokens": [
+        "feedback/*-surface",
+        "feedback/*-text"
+      ],
+      "figmaComponentSets": {
+        "Toast": {
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        },
+        "toast-composition": {
+          "description": {
+            "type": "TEXT"
+          },
+          "showAction": {
+            "type": "BOOLEAN"
+          },
+          "showIcon": {
+            "type": "BOOLEAN"
+          },
+          "title": {
+            "type": "TEXT"
+          },
+          "showTitle": {
+            "type": "BOOLEAN"
+          },
+          "showDescription": {
+            "type": "BOOLEAN"
+          },
+          "showClose": {
+            "type": "BOOLEAN"
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        },
+        "toast-icon": {
+          "Icon": {
+            "type": "INSTANCE_SWAP"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "Default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Pestañas",
+      "slug": "tabs",
+      "level": "Moléculas",
+      "figmaPage": "Tabs",
+      "doc": "docs/components/tabs.md",
+      "code": "src/components/Tabs.tsx",
+      "heroui": "Tabs",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Focus",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "border/default"
+      ],
+      "figmaComponentSets": {
+        "Tabs": {
+          "Tab 2": {
+            "type": "BOOLEAN"
+          },
+          "Tab 3": {
+            "type": "BOOLEAN"
+          },
+          "Tab 4": {
+            "type": "BOOLEAN"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "underlined",
+              "bordered",
+              "light"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        },
+        "Tab": {
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "md",
+              "sm",
+              "lg"
+            ]
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "underlined"
+            ]
+          },
+          "Color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primaty",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Acordeón",
+      "slug": "accordion",
+      "level": "Moléculas",
+      "figmaPage": "Accordion",
+      "doc": "docs/components/accordion.md",
+      "code": "src/components/Accordion.tsx",
+      "heroui": "Accordion",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Expandido",
+        "Disabled"
+      ],
+      "tokens": [
+        "surface/default",
+        "border/default",
+        "text/primary"
+      ],
+      "figmaComponentSets": {
+        "Accordion": {
+          "Accordion Start": {
+            "type": "BOOLEAN"
+          },
+          "Accordion 2": {
+            "type": "BOOLEAN"
+          },
+          "Accordion 3": {
+            "type": "BOOLEAN"
+          },
+          "Accordion 4": {
+            "type": "BOOLEAN"
+          },
+          "Accordion 5": {
+            "type": "BOOLEAN"
+          },
+          "Accordion Last": {
+            "type": "BOOLEAN"
+          },
+          "style": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "shadow",
+              "bordered",
+              "splitted"
+            ]
+          }
+        },
+        "AccordionItem": {
+          "Subtitle": {
+            "type": "BOOLEAN"
+          },
+          "Subtitle Text": {
+            "type": "TEXT"
+          },
+          "Content Text": {
+            "type": "TEXT"
+          },
+          "Title Text": {
+            "type": "TEXT"
+          },
+          "StartContent": {
+            "type": "INSTANCE_SWAP"
+          },
+          "ShowStartContent": {
+            "type": "BOOLEAN"
+          },
+          "isExpanded": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          },
+          "style": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "splitted"
+            ]
+          },
+          "isLast": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "isCompact": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Tarjeta",
+      "slug": "card",
+      "level": "Moléculas",
+      "figmaPage": "Card",
+      "doc": "docs/components/card.md",
+      "code": "src/components/Card.tsx",
+      "heroui": "Card",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Pressed"
+      ],
+      "tokens": [
+        "surface/default",
+        "elevation/sm",
+        "radius/lg"
+      ],
+      "figmaComponentSets": {
+        "Card": {
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "shadow": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          }
+        },
+        "card-variant": {
+          "type": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "With Divider",
+              "With Footer",
+              "With Abs Image Header",
+              "With Abs Image Header Footer",
+              "Cover Img",
+              "Center Img",
+              "Primary Action",
+              "Center Img With Header"
+            ]
+          }
+        },
+        "card-footer": {
+          "blur": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          },
+          "type": {
+            "type": "VARIANT",
+            "options": [
+              "link",
+              "title + desc",
+              "title + cta"
+            ]
+          }
+        },
+        "card-bg": {
+          "fill": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "cover"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Carrusel",
+      "slug": "carousel",
+      "level": "Moléculas",
+      "figmaPage": "Carousel",
+      "doc": "docs/components/carousel.md",
+      "code": "src/components/Carousel.tsx",
+      "heroui": null,
+      "status": "PENDIENTE",
+      "states": [
+        "Default",
+        "Hover",
+        "Focus"
+      ],
+      "tokens": [
+        "surface/default",
+        "action/primary"
+      ],
+      "figmaComponentSets": {
+        "Carousel": {
+          "showThumbnails": {
+            "type": "BOOLEAN"
+          },
+          "showActions": {
+            "type": "BOOLEAN"
+          },
+          "showIndicator": {
+            "type": "BOOLEAN"
+          },
+          "showClose": {
+            "type": "BOOLEAN"
+          },
+          "type": {
+            "type": "VARIANT",
+            "options": [
+              "in-place",
+              "modal",
+              "miniatures"
+            ]
+          }
+        },
+        "carousel-thumbnail": {
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "full",
+              "large",
+              "medium",
+              "none",
+              "small"
+            ]
+          },
+          "isActive": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Grupo de avatares",
+      "slug": "avatar-group",
+      "level": "Moléculas",
+      "figmaPage": "Avatar Group",
+      "doc": "docs/components/avatar-group.md",
+      "code": "src/components/AvatarGroup.tsx",
+      "heroui": "AvatarGroup",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Contador"
+      ],
+      "tokens": [
+        "surface/muted",
+        "border/default"
+      ],
+      "figmaComponentSets": {
+        "Avatar Group": {
+          "maxCount": {
+            "type": "BOOLEAN"
+          },
+          "Avatar n.2": {
+            "type": "BOOLEAN"
+          },
+          "Avatar n.3": {
+            "type": "BOOLEAN"
+          },
+          "Avatar n.4": {
+            "type": "BOOLEAN"
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "lg",
+              "sm",
+              "md"
+            ]
+          },
+          "isGrid": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "primary",
+              "default",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Grupo de botones",
+      "slug": "button-group",
+      "level": "Moléculas",
+      "figmaPage": "ButtonGroup",
+      "doc": "docs/components/button-group.md",
+      "code": "src/components/ButtonGroup.tsx",
+      "heroui": "ButtonGroup",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Focus",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "border/default"
+      ],
+      "figmaComponentSets": {
+        "Button Group": {
+          "Button 2": {
+            "type": "BOOLEAN"
+          },
+          "Button 3": {
+            "type": "BOOLEAN"
+          },
+          "Button 4": {
+            "type": "BOOLEAN"
+          },
+          "Button 5": {
+            "type": "BOOLEAN"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "solid",
+              "bordered",
+              "light",
+              "flat",
+              "faded",
+              "shadow",
+              "ghost"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "lg",
+              "md"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Grupo de casillas",
+      "slug": "checkbox-group",
+      "level": "Moléculas",
+      "figmaPage": "Checkbox Group",
+      "doc": "docs/components/checkbox-group.md",
+      "code": "src/components/CheckboxGroup.tsx",
+      "heroui": "CheckboxGroup",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Error",
+        "Disabled"
+      ],
+      "tokens": [
+        "text/primary",
+        "action/danger"
+      ],
+      "figmaComponentSets": {
+        "Checkbox Group": {
+          "hasError": {
+            "type": "BOOLEAN"
+          },
+          "hasLabel": {
+            "type": "BOOLEAN"
+          },
+          "hasDescription": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "lineThrough": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "orientation": {
+            "type": "VARIANT",
+            "options": [
+              "vertical",
+              "horizontal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Código de un solo uso",
+      "slug": "input-otp",
+      "level": "Moléculas",
+      "figmaPage": "Input OTP",
+      "doc": "docs/components/input-otp.md",
+      "code": "src/components/InputOtp.tsx",
+      "heroui": "InputOtp",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Focus",
+        "Completo",
+        "Error"
+      ],
+      "tokens": [
+        "border/default",
+        "focus/ring",
+        "action/danger"
+      ],
+      "figmaComponentSets": {
+        "Input OTP": {
+          "5th": {
+            "type": "BOOLEAN"
+          },
+          "6th": {
+            "type": "BOOLEAN"
+          },
+          "7th": {
+            "type": "BOOLEAN"
+          },
+          "8th": {
+            "type": "BOOLEAN"
+          },
+          "Description": {
+            "type": "BOOLEAN"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "flat",
+              "faded",
+              "bordered",
+              "underlined"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        },
+        "input-otp-field": {
+          "Instance": {
+            "type": "INSTANCE_SWAP"
+          },
+          "state": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "selected",
+              "filled"
+            ]
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "flat",
+              "faded",
+              "bordered",
+              "underlined"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Calendario",
+      "slug": "calendar",
+      "level": "Moléculas",
+      "figmaPage": "Calendar",
+      "doc": "docs/components/calendar.md",
+      "code": "src/components/Calendar.tsx",
+      "heroui": "Calendar",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hoy",
+        "Seleccionado",
+        "Rango",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "surface/muted"
+      ],
+      "figmaComponentSets": {
+        "Calendar": {
+          "type": {
+            "type": "VARIANT",
+            "options": [
+              "day",
+              "year"
+            ]
+          }
+        },
+        "calendar-day": {
+          "state": {
+            "type": "VARIANT",
+            "options": [
+              "hover",
+              "selected",
+              "default",
+              "disabled",
+              "hidden"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "foreground",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "showShadow": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          }
+        },
+        "calendar-date": {
+          "showMonthAndYearPickers": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          },
+          "open": {
+            "type": "VARIANT",
+            "options": [
+              "false",
+              "true"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Progreso",
+      "slug": "progress",
+      "level": "Moléculas",
+      "figmaPage": "Progress",
+      "doc": "docs/components/progress.md",
+      "code": "src/components/Progress.tsx",
+      "heroui": "Progress",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "En progreso",
+        "Completo"
+      ],
+      "tokens": [
+        "action/primary",
+        "surface/muted"
+      ],
+      "figmaComponentSets": {
+        "Progress": {
+          "Label": {
+            "type": "BOOLEAN"
+          },
+          "Value Label": {
+            "type": "BOOLEAN"
+          },
+          "showLabel": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "isStriped": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Control deslizante",
+      "slug": "slider",
+      "level": "Moléculas",
+      "figmaPage": "Slider",
+      "doc": "docs/components/slider.md",
+      "code": "src/components/Slider.tsx",
+      "heroui": "Slider",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Dragging",
+        "Disabled"
+      ],
+      "tokens": [
+        "action/primary",
+        "surface/muted"
+      ],
+      "figmaComponentSets": {
+        "Slider": {
+          "type": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "disabled"
+            ]
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger",
+              "foreground"
+            ]
+          }
+        },
+        "slider-composition": {
+          "showMarks": {
+            "type": "BOOLEAN"
+          },
+          "showTooltip": {
+            "type": "BOOLEAN"
+          },
+          "showHeader": {
+            "type": "BOOLEAN"
+          },
+          "showSteps": {
+            "type": "BOOLEAN"
+          },
+          "showThumb": {
+            "type": "BOOLEAN"
+          },
+          "thumbs": {
+            "type": "VARIANT",
+            "options": [
+              "single",
+              "range"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Tooltip",
+      "slug": "tooltip",
+      "level": "Moléculas",
+      "figmaPage": "Tooltip",
+      "doc": "docs/components/tooltip.md",
+      "code": "src/components/Tooltip.tsx",
+      "heroui": "Tooltip",
+      "status": "disponible",
+      "states": [
+        "Oculto",
+        "Visible"
+      ],
+      "tokens": [
+        "surface/default",
+        "text/primary"
+      ],
+      "figmaComponentSets": {
+        "Tooltip": {
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger",
+              "default"
+            ]
+          }
+        },
+        "tooltip-composition": {
+          "content": {
+            "type": "TEXT"
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        },
+        "tooltip-arrowPosition": {
+          "showArrow": {
+            "type": "BOOLEAN"
+          },
+          "arrowPosition": {
+            "type": "VARIANT",
+            "options": [
+              "topStart",
+              "topCenter",
+              "topEnd",
+              "rightStart",
+              "rightCenter",
+              "rightEnd",
+              "leftStart",
+              "leftCenter",
+              "leftEnd",
+              "bottomStart",
+              "bottomCenter",
+              "bottomEnd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Código",
+      "slug": "code",
+      "level": "Moléculas",
+      "figmaPage": "Code",
+      "doc": "docs/components/code.md",
+      "code": "src/components/Code.tsx",
+      "heroui": "Code",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Copiado"
+      ],
+      "tokens": [
+        "surface/muted",
+        "text/primary"
+      ],
+      "figmaComponentSets": {
+        "Code": {
+          "children": {
+            "type": "TEXT"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "size": {
+            "type": "VARIANT",
+            "options": [
+              "md",
+              "sm",
+              "lg"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg",
+              "full"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Usuario",
+      "slug": "user",
+      "level": "Moléculas",
+      "figmaPage": "User",
+      "doc": "docs/components/user.md",
+      "code": "src/components/User.tsx",
+      "heroui": "User",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Focus"
+      ],
+      "tokens": [
+        "text/primary",
+        "text/secondary",
+        "surface/muted"
+      ],
+      "figmaComponentSets": {
+        "User": {
+          "name": {
+            "type": "TEXT"
+          },
+          "variant": {
+            "type": "VARIANT",
+            "options": [
+              "DefaultAvatar",
+              "WithDescription",
+              "WithLink",
+              "default"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "Tabla",
+      "slug": "table",
+      "level": "Organismos",
+      "figmaPage": "Table",
+      "doc": "docs/components/table.md",
+      "code": "src/components/Table.tsx",
+      "heroui": "Table",
+      "status": "disponible",
+      "states": [
+        "Default",
+        "Hover",
+        "Selected",
+        "Ordenado"
+      ],
+      "tokens": [
+        "surface/default",
+        "border/default",
+        "surface/muted"
+      ],
+      "figmaComponentSets": {
+        "Table": {
+          "ShowHeader": {
+            "type": "BOOLEAN"
+          },
+          "Row 1…10": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "radius": {
+            "type": "VARIANT",
+            "options": [
+              "none",
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "shadow": {
+            "type": "VARIANT",
+            "options": [
+              "sm",
+              "md",
+              "lg",
+              "none"
+            ]
+          },
+          "isWrapped": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          },
+          "sortableMode": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "ascending",
+              "descending"
+            ]
+          },
+          "isSelectable": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "isEmpty": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        },
+        "TableRow": {
+          "R_Column Start…End": {
+            "type": "BOOLEAN"
+          },
+          "SelectionMode": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "isStriped": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "selectable": {
+            "type": "VARIANT",
+            "options": [
+              "on",
+              "off"
+            ]
+          },
+          "isDisabled": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        },
+        "TableHeader": {
+          "Header Text": {
+            "type": "INSTANCE_SWAP"
+          },
+          "H_Column Start…End": {
+            "type": "BOOLEAN"
+          },
+          "color": {
+            "type": "VARIANT",
+            "options": [
+              "default",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "isSelected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          },
+          "allSelected": {
+            "type": "VARIANT",
+            "options": [
+              "off",
+              "on"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
